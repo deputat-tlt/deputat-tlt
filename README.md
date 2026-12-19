@@ -13,6 +13,11 @@
 - Разрабатываю и развиваю **VIAVPN**: Telegram-бот, мини-приложение, подписки, платежи, серверы и мониторинг
 - Автоматизирую продажи, поддержку и инфраструктуру: боты, интеграции, алерты, деплой
 
+## Портфолио
+
+- **VIAVPN** — VPN-сервис: [сайт](https://viaservice.online) · [Telegram-бот](https://t.me/viavpnru_bot) · [канал](https://t.me/viavpn_ru)
+- **Магазин звёзд** — продажа Telegram Stars на FunPay и Playerok
+
 ## Проекты
 
 - **VIAVPN** — VPN-сервис: Telegram-бот [@viavpnru_bot](https://t.me/viavpnru_bot), мини-приложение, подписки и оплата
