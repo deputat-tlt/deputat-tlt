@@ -1,10 +1,6 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-light.svg" width="100%" alt="Deputat — Python • FastAPI • Linux • Docker • Telegram-боты">
-  </picture>
-</p>
+# Привет, я Депутат 👋
+
+**Python • FastAPI • Linux • Docker • Telegram-боты**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -17,19 +13,10 @@
 - Разрабатываю и развиваю **VIAVPN**: Telegram-бот, мини-приложение, подписки, платежи, серверы и мониторинг
 - Автоматизирую продажи, поддержку и инфраструктуру: боты, интеграции, алерты, деплой
 
-## Портфолио
-
-- **VIAVPN** — VPN-сервис: [сайт](https://viaservice.online) · [Telegram-бот](https://t.me/viavpnru_bot) · [канал](https://t.me/viavpn_ru)
-- **Магазин звёзд** — продажа Telegram Stars на FunPay и Playerok
-
 ## Проекты
 
 - **VIAVPN** — VPN-сервис: Telegram-бот [@viavpnru_bot](https://t.me/viavpnru_bot), мини-приложение, подписки и оплата
 - **Магазин звёзд** — продажа Telegram Stars на FunPay и Playerok
-
-## Стек
-
-`Python` `FastAPI` `Linux` `Nginx` `Docker` `systemd` `Xray/Remnawave` `SQLite` `PostgreSQL` `Telegram Bot API`
 
 ## Контакты
 
